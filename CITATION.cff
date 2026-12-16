@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Open FDA QMSR, 21 CFR Part 11, FDA CSA & EU GMP Annex 22 Validation Templates"
+message: "These templates are dedicated to the public domain under CC0-1.0. Attribution is optional; if you cite them in quality procedures, audit packs, or training materials, you may use the metadata below."
+type: dataset
+authors:
+  - name: "Seal (Opvia Ltd.)"
+    website: "https://seal.run"
+url: "https://seal.run/reports/state-of-gxp-2026"
+repository-code: "https://github.com/opvia/open-qmsr-csa-templates"
+license: CC0-1.0
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - fda-qmsr
+  - iso-13485
+  - 21-cfr-part-11
+  - fda-csa
+  - csv
+  - gamp-5
+  - eu-gmp-annex-11
+  - eu-gmp-annex-22
+  - gxp
+  - eqms
+  - validation
+  - ai-governance
