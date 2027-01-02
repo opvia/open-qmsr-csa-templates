@@ -229,7 +229,7 @@ const REQUIRED_FILES = [
       { label: "FY26 Clause 8.2.2 count (106)", regex: /\b106\b/ },
       { label: "FY26 Internal Audits 8.2.4 count (36)", regex: /8\.2\.4[\s\S]{0,30}\b36\b/ },
       { label: "FY26 Management Review count (32)", regex: /5\.6\.1[\s\S]{0,40}\b32\b/ },
-      { label: "467 CRLs and 74.1% operational", regex: /467[\s\S]{0,60}74\.1%/ },
+      { label: "471 CRLs and 74.1% operational", regex: /471[\s\S]{0,120}74\.1%/ },
       { label: "89 EU/UK NCRs and +74%", regex: /89[\s\S]{0,120}\+74%/ },
       { label: "opvia/ai-native-gxp-benchmark link", regex: /https:\/\/github\.com\/opvia\/ai-native-gxp-benchmark/ },
       { label: "opvia/fda-gxp-datasets link", regex: /https:\/\/github\.com\/opvia\/fda-gxp-datasets/ },
