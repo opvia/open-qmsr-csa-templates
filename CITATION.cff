@@ -1,19 +1,28 @@
 cff-version: 1.2.0
-title: "Open FDA QMSR, 21 CFR Part 11, FDA CSA & EU GMP Annex 22 Validation Templates"
-message: "These templates are dedicated to the public domain under CC0-1.0. Attribution is optional; if you cite them in quality procedures, audit packs, or training materials, you may use the metadata below."
+title: "Open FDA QMSR (ISO 13485), 21 CFR Part 11, FDA CSA & Draft EU GMP Annex 22 Validation Templates"
+message: "These validation and audit templates are dedicated to the public domain under CC0-1.0. Attribution is optional; if you cite them in quality procedures, validation packs, RFPs, or training materials, you may use the metadata below."
 type: dataset
 authors:
-  - name: "Seal (Opvia Ltd.)"
+  - name: "Opvia Ltd (Seal)"
     website: "https://seal.run"
-url: "https://seal.run/reports/state-of-gxp-2026"
-repository-code: "https://github.com/opvia/open-qmsr-csa-templates"
+version: "2027.1"
+date-released: "2027-01-02"
 license: CC0-1.0
-version: "1.0.0"
-date-released: "2026-12-16"
+repository-code: "https://github.com/opvia/open-qmsr-csa-templates"
+url: "https://seal.run/tools/rfp-builder"
+abstract: "Five free public-domain (CC0-1.0) audit, procurement, and validation templates for medical device, pharma, biotech, and CDMO QA and CSV/CSA teams covering FDA QMSR (21 CFR Part 820 / ISO 13485:2016), FDA Computer Software Assurance (CSA) and GAMP 5 (2nd Edition) URS/risk matrices, 21 CFR Part 11 and EU GMP Annex 11 controls, Draft EU GMP Annex 22 AI governance model cards, and a 7-test GxP vendor live demo scorecard, paired with Seal's free GxP Software RFP & URS Builder."
+identifiers:
+  - type: url
+    value: "https://seal.run/tools/rfp-builder"
+    description: "Free GxP Software RFP & URS Builder"
+  - type: url
+    value: "https://seal.run/reports/state-of-gxp-2026"
+    description: "2026-2027 State of FDA & EU GxP Compliance and AI Report"
 keywords:
   - fda-qmsr
   - iso-13485
   - 21-cfr-part-11
+  - 21-cfr-820
   - fda-csa
   - csv
   - gamp-5
@@ -22,4 +31,7 @@ keywords:
   - gxp
   - eqms
   - validation
+  - rfp
+  - urs
   - ai-governance
+  - cc0

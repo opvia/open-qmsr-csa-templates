@@ -2,7 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![Validate Templates](https://github.com/opvia/open-qmsr-csa-templates/actions/workflows/validate.yml/badge.svg)](https://github.com/opvia/open-qmsr-csa-templates/actions/workflows/validate.yml)
-[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/opvia/open-qmsr-csa-templates/releases/tag/v1.0.0)
+[![Release: v2027.1](https://img.shields.io/badge/Release-v2027.1-blue.svg)](https://github.com/opvia/open-qmsr-csa-templates/releases/tag/v2027.1)
 
 Free, public-domain (**CC0-1.0**) audit and validation templates for medical device, pharmaceutical, biotechnology, and CDMO Quality Assurance (QA), Computer System Validation / Computer Software Assurance (CSV/CSA), and Regulatory Affairs teams. Copy, fork, rebrand, or import any document directly into your controlled Quality Management System (QMS) with zero attribution requirements or licensing restrictions.
 
